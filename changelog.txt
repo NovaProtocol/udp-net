@@ -1,0 +1,10 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-11-08
+  Features:
+    - Generic localhost UDP transport with framed events, chunking, request/reply, duplicate
+      suppression and a stable request id across retries.
+    - Polls helpers.recv_udp() every tick and dispatches on_udp_packet_received.
+    - Explicit server-role helper and bounded reply cache.
+    - Generic release script for GitHub and the Factorio mod portal.
+---------------------------------------------------------------------------------------------------

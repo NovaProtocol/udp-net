@@ -1,0 +1,13 @@
+{
+  "name": "udp-net",
+  "version": "1.0.0",
+  "title": "UDP Net",
+  "author": "NovaProtocol",
+  "contact": "https://github.com/NovaProtocol/udp-net",
+  "homepage": "https://github.com/NovaProtocol/udp-net",
+  "description": "Generic localhost UDP transport for Factorio mods: framed events, chunking, request/reply and acknowledgements.",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.0"
+  ]
+}
