@@ -24,7 +24,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_REPO = "NovaProtocol/udp-net"
-SHIPPED = ["info.json", "control.lua", "changelog.txt", "LICENSE", "README.md"]
+SHIPPED = ["info.json", "control.lua", "lib.lua", "changelog.txt", "LICENSE", "README.md"]
 SHIPPED_DIRS = ["lib"]
 MOD_PORTAL = "https://mods.factorio.com"
 

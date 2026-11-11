@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2026-11-09
+  Fixed:
+    - added the public `lib.lua` shim so `require("__udp-net__.lib")` resolves. The 1.0.0 zip only had
+      `lib/init.lua`, which Factorio's require does not find for that path.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.0
 Date: 2026-11-08
   Features:
